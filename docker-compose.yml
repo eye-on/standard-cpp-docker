@@ -1,0 +1,10 @@
+services:
+  cpp:
+    build: .
+    image: cpp-dev:latest
+    container_name: cpp-dev
+    working_dir: /workspace
+    volumes:
+      - ./workspace:/workspace
+    stdin_open: true
+    tty: true
